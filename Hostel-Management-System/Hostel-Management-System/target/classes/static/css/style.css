@@ -1,0 +1,254 @@
+:root{--p1:#7c5cff;--p2:#ff4d9d;--p3:#22d3ee;--glass:rgba(255,255,255,.06);--glass-line:rgba(255,255,255,.12);--muted:#a7a9c9}
+*{font-family:'Poppins','Segoe UI',system-ui,sans-serif}
+body{min-height:100vh;color:#f1f2ff;overflow-x:hidden;
+  background:linear-gradient(160deg,#0d0b24 0%,#1a1448 50%,#0f0c29 100%) fixed}
+
+/* glowing background orbs */
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.45;z-index:-1;pointer-events:none;animation:float 14s ease-in-out infinite}
+.o1{width:420px;height:420px;background:#7c5cff;top:-120px;left:-100px}
+.o2{width:380px;height:380px;background:#ff4d9d;top:30%;right:-140px;animation-delay:-5s}
+.o3{width:340px;height:340px;background:#22d3ee;bottom:-120px;left:25%;animation-delay:-9s;opacity:.3}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(40px)}}
+
+/* hero */
+.hero{padding:54px 0 70px;text-align:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;letter-spacing:-.5px;margin:14px 0 8px}
+.hero p{color:var(--muted);font-size:1.05rem}
+.hero-badge{display:inline-block;background:var(--glass);border:1px solid var(--glass-line);backdrop-filter:blur(10px);
+  padding:6px 16px;border-radius:99px;font-size:.8rem;font-weight:600;color:#d8ccff}
+.grad{background:linear-gradient(90deg,var(--p3),var(--p1),var(--p2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.app-main{max-width:1000px;padding-bottom:50px;margin-top:-20px;animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+.sec-title{margin:0 4px 16px;font-size:.78rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:2px}
+
+/* dashboard module cards */
+.module{position:relative;height:100%;padding:28px;border-radius:24px;cursor:pointer;overflow:hidden;
+  background:var(--glass);border:1px solid var(--glass-line);backdrop-filter:blur(14px);transition:.3s}
+.module::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(124,92,255,.25),rgba(255,77,157,.18));opacity:0;transition:.3s}
+.module:hover{transform:translateY(-8px);border-color:rgba(255,255,255,.3);box-shadow:0 20px 50px rgba(124,92,255,.35)}
+.module:hover::before{opacity:1}
+.module>*{position:relative}
+.module b{font-size:1.15rem;font-weight:700}
+.module p{margin:6px 0 0;color:var(--muted);font-size:.88rem}
+.module .go{position:absolute;right:22px;bottom:20px;font-size:1.5rem;color:#fff;opacity:.35;transition:.3s}
+.module:hover .go{opacity:1;transform:translateX(4px)}
+.ico{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;margin-bottom:20px;color:#fff;font-size:1.7rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.g1{background:linear-gradient(135deg,#7c5cff,#b06bff)}
+.g2{background:linear-gradient(135deg,#22d3ee,#3b82f6)}
+.g3{background:linear-gradient(135deg,#ff9f43,#ff4d9d)}
+
+/* glass panels */
+.panel{background:var(--glass);border:1px solid var(--glass-line);backdrop-filter:blur(14px);border-radius:24px;
+  padding:28px;margin-bottom:20px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.panel h4,.panel h5{font-weight:700}
+
+/* forms */
+.form-label{font-size:.72rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.form-control{background:rgba(255,255,255,.07);border:1.5px solid var(--glass-line);color:#fff;border-radius:14px;padding:.7rem 1rem}
+.form-control::placeholder{color:#7f82a8}
+.form-control:focus{background:rgba(255,255,255,.1);border-color:var(--p1);color:#fff;box-shadow:0 0 0 4px rgba(124,92,255,.25)}
+.form-control[readonly]{background:rgba(255,255,255,.03);color:#c9b8ff;font-weight:600;border-style:dashed}
+input[type=date]{color-scheme:dark}
+
+/* buttons */
+.btn{border-radius:14px;font-weight:600}
+.btn-primary{background:linear-gradient(135deg,var(--p1),var(--p2));border:0;box-shadow:0 8px 22px rgba(255,77,157,.35);transition:.25s}
+.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.1);box-shadow:0 12px 28px rgba(255,77,157,.5)}
+.btn-outline-light{border-color:var(--glass-line)}
+.btn-outline-primary{--bs-btn-color:#b9a6ff;--bs-btn-border-color:rgba(124,92,255,.5);--bs-btn-hover-bg:var(--p1);--bs-btn-hover-border-color:var(--p1)}
+.btn-outline-danger{--bs-btn-color:#ff7a9c;--bs-btn-border-color:rgba(255,77,120,.5)}
+
+/* table */
+.table{--bs-table-bg:transparent;--bs-table-color:#eceeff;--bs-table-hover-bg:rgba(124,92,255,.12);--bs-table-hover-color:#fff}
+.table thead th{background:rgba(255,255,255,.06);color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:1.2px;border:0;padding:14px 12px}
+.table thead th:first-child{border-radius:12px 0 0 12px}.table thead th:last-child{border-radius:0 12px 12px 0}
+.table td{padding:14px 12px;border-color:rgba(255,255,255,.07)}
+.id-badge{background:rgba(124,92,255,.2);color:#c9b8ff;font-weight:700;padding:5px 12px;border-radius:99px;border:1px solid rgba(124,92,255,.4)}
+.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.85rem;color:#fff;
+  background:linear-gradient(135deg,var(--p1),var(--p2));box-shadow:0 4px 12px rgba(124,92,255,.4);flex:none}
+.room-chip{background:rgba(34,211,238,.12);color:#67e8f9;border:1px solid rgba(34,211,238,.3);padding:4px 11px;border-radius:10px;font-weight:600;font-size:.85rem}
+.badge.text-bg-danger{background:rgba(255,77,120,.18)!important;color:#ff8fab!important;border:1px solid rgba(255,77,120,.4)}
+.badge.text-bg-success{background:rgba(16,185,129,.18)!important;color:#5eead4!important;border:1px solid rgba(16,185,129,.4)}
+.badge{padding:.5em .9em;font-weight:600}
+.count{margin:18px 0 6px;font-size:.85rem;color:var(--muted);font-weight:600}
+
+/* modals */
+.modal-content{background:rgba(26,20,72,.92);backdrop-filter:blur(20px);border:1px solid var(--glass-line);border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.modal-backdrop.show{opacity:.65}
+.bigid{font-size:2.6rem;font-weight:800;text-align:center;margin:12px 0;padding:10px 0;border-radius:18px;
+  background:linear-gradient(135deg,rgba(124,92,255,.25),rgba(255,77,157,.2));border:1px solid var(--glass-line);
+  background-clip:padding-box}
+.alert-danger{background:rgba(255,77,120,.15);border-color:rgba(255,77,120,.4);color:#ffb3c6}
+.text-muted{color:var(--muted)!important}
+
+
+/* Added campus background image */
+body{
+  background:
+    linear-gradient(rgba(10,9,28,.78),rgba(10,9,28,.86)),
+    url('../images/alvas-campus-background.jpeg') center center / cover no-repeat fixed;
+}
+
+
+/* Updated campus background: show the uploaded photo without a dark overlay */
+html, body {
+  background: url('../images/alvas-campus-background.jpeg') center center / cover no-repeat fixed !important;
+  background-color: transparent !important;
+  background-image: url('../images/alvas-campus-background.jpeg') !important;
+}
+
+
+/* =====================================================
+   READABILITY FIX: photo stays clear, content gets
+   solid dark backing so text is always easy to read
+   ===================================================== */
+:root{--muted:#d9dbf7;--card-bg:rgba(14,11,40,.88);--card-line:rgba(255,255,255,.22)}
+
+/* hero: dark pill behind the heading */
+.hero{padding:40px 0 56px}
+.hero .container{display:inline-block;max-width:760px;padding:26px 40px 28px;border-radius:28px;
+  background:var(--card-bg);border:1px solid var(--card-line);backdrop-filter:blur(10px);
+  box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.hero h1{text-shadow:none}
+.hero p{color:#e6e7ff}
+.hero-badge{background:rgba(124,92,255,.25);color:#fff;border-color:rgba(255,255,255,.3)}
+
+/* section title as a visible label */
+.sec-title{display:inline-block;background:var(--card-bg);color:#fff;padding:8px 18px;border-radius:99px;
+  border:1px solid var(--card-line);margin-bottom:18px}
+
+/* dashboard option cards: solid, high contrast */
+.module{background:var(--card-bg);border:1px solid var(--card-line);backdrop-filter:blur(8px);
+  box-shadow:0 14px 36px rgba(0,0,0,.5)}
+.module b{color:#fff;font-size:1.25rem;display:block}
+.module p{color:#e3e4ff;font-size:.95rem;margin-top:6px;padding-right:44px}
+.module .go{opacity:.8}
+
+/* inner pages (Add / View / Reports) */
+.panel{background:var(--card-bg);border:1px solid var(--card-line);backdrop-filter:blur(8px);
+  box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.panel h4,.panel h5{color:#fff}
+.btn-outline-light{background:var(--card-bg);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-outline-light:hover{background:#fff;color:#1a1448}
+
+/* forms */
+.form-label{color:#e3e4ff;font-size:.78rem}
+.form-control{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff}
+.form-control::placeholder{color:#b3b6dc}
+.form-control[readonly]{background:rgba(255,255,255,.06);color:#d9ccff}
+
+/* tables */
+.table{--bs-table-color:#fff}
+.table thead th{background:rgba(124,92,255,.28);color:#fff}
+.table td{border-color:rgba(255,255,255,.14);font-size:.95rem}
+.count{color:#fff;font-size:.9rem}
+.text-muted{color:#e3e4ff!important}
+.badge.text-bg-danger{background:rgba(255,77,120,.28)!important;color:#ffd0dc!important}
+.badge.text-bg-success{background:rgba(16,185,129,.28)!important;color:#b8fff0!important}
+.room-chip{background:rgba(34,211,238,.2);color:#a5f3fc}
+.id-badge{background:rgba(124,92,255,.35);color:#fff}
+
+/* popups */
+.modal-content{background:rgba(18,14,52,.98);border-color:var(--card-line)}
+.modal-backdrop.show{opacity:.75}
+
+
+/* =====================================================
+   HOME LAYOUT v2: keep ALVA'S name + buildings fully
+   visible. Title and options sit in a slim bottom dock.
+   Inner pages (Add / View / Reports) get the full area.
+   ===================================================== */
+.orb{display:none}
+
+/* ---- HOME MODE ---- */
+body.home-mode{display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh}
+body.home-mode .hero{padding:0 12px 10px;margin:0}
+body.home-mode .hero .container{display:inline-block;padding:8px 26px 10px;border-radius:18px;
+  background:rgba(14,11,40,.82);box-shadow:0 8px 24px rgba(0,0,0,.4);max-width:none}
+body.home-mode .hero-badge{display:none}
+body.home-mode .hero h1{font-size:clamp(1.15rem,2.4vw,1.6rem);margin:0;line-height:1.25}
+body.home-mode .hero p{font-size:.85rem;margin:0}
+body.home-mode .app-main{margin-top:0;padding-bottom:18px}
+body.home-mode .sec-title{display:none}
+
+/* compact horizontal option cards */
+body.home-mode .module{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center;
+  padding:12px 16px;border-radius:18px;background:rgba(14,11,40,.84)}
+body.home-mode .module .ico{grid-row:1 / span 2;width:48px;height:48px;margin:0;font-size:1.3rem;border-radius:14px}
+body.home-mode .module b{font-size:1.05rem;align-self:end}
+body.home-mode .module p{font-size:.82rem;margin:0;padding-right:30px;align-self:start}
+body.home-mode .module .go{right:14px;bottom:50%;transform:translateY(50%);font-size:1.3rem}
+body.home-mode .module:hover{transform:translateY(-4px)}
+body.home-mode .module:hover .go{transform:translateY(50%) translateX(4px)}
+
+/* ---- INNER PAGES: hide big header, content starts at top ---- */
+body:not(.home-mode) .hero{display:none}
+body:not(.home-mode) .app-main{margin-top:0;padding-top:24px}
+body:not(.home-mode) .panel{background:rgba(14,11,40,.93)}
+
+
+/* ---- Saved-ID popup: always clearly visible ---- */
+.saved-title{color:#fff;font-weight:700}
+.saved-label{color:#e3e4ff;font-size:.8rem;text-transform:uppercase;letter-spacing:1px}
+.saved-line{color:#fff}
+.bigid{color:#fff!important;text-shadow:0 2px 10px rgba(0,0,0,.6);min-height:70px;
+  background:linear-gradient(135deg,rgba(124,92,255,.55),rgba(255,77,157,.45))!important;border:2px solid rgba(255,255,255,.5)}
+
+/* ---- Report result popup ---- */
+#reportModal .modal-title{color:#fff;font-weight:700}
+#reportModal .rep-sub{color:#e3e4ff;font-size:.85rem}
+#reportModal .count{margin-top:0}
+
+
+/* =====================================================
+   WHITE BACKGROUND for Add Student / View Students / Reports
+   ===================================================== */
+#addSec .panel, #viewSec .panel, #reportSec .panel,
+body:not(.home-mode) .panel{
+  background:#fff!important;border:1px solid #d9dbea;backdrop-filter:none;
+  box-shadow:0 20px 50px rgba(0,0,0,.35);color:#1b1d3a}
+.panel h4,.panel h5{color:#1b1d3a!important}
+.panel .form-label{color:#4a4d73}
+.panel .form-control{background:#f6f7fc;border:1.5px solid #c9cce3;color:#1b1d3a}
+.panel .form-control::placeholder{color:#8a8db0}
+.panel .form-control:focus{background:#fff;border-color:var(--p1);color:#1b1d3a}
+.panel .form-control[readonly]{background:#eef0fb;color:#4b2fd0;border:1.5px dashed #b7bbe0;font-weight:700}
+.panel input[type=date]{color-scheme:light}
+.panel .invalid-feedback{color:#d6335f}
+.panel .text-muted{color:#5b5e84!important}
+.panel .count{color:#1b1d3a}
+.panel .table{--bs-table-color:#1b1d3a;--bs-table-hover-bg:#f0eeff;--bs-table-hover-color:#1b1d3a}
+.panel .table thead th{background:#ece9ff;color:#2b2470}
+.panel .table td{border-color:#e3e5f3}
+.panel .id-badge{background:#ece9ff;color:#4b2fd0;border-color:#c9bcff}
+.panel .room-chip{background:#e0f7fb;color:#0e7490;border-color:#a5e3ee}
+.panel .badge.text-bg-danger{background:#ffe3ea!important;color:#c0254f!important;border-color:#ffb3c6}
+.panel .badge.text-bg-success{background:#dcfaf0!important;color:#0f766e!important;border-color:#9be8d2}
+.panel .btn-outline-primary{--bs-btn-color:#5b3fe0;--bs-btn-border-color:#a898f5}
+.panel .btn-outline-danger{--bs-btn-color:#d6335f;--bs-btn-border-color:#f0a0b6}
+.panel .alert-danger{background:#ffe3ea;border-color:#ffb3c6;color:#a1173e}
+/* Back buttons on inner pages: readable on photo */
+body:not(.home-mode) .btn-outline-light{background:#fff;color:#1b1d3a;border-color:#fff}
+body:not(.home-mode) .btn-outline-light:hover{background:#ece9ff}
+
+
+/* =====================================================
+   REPORT RESULT POPUP: white background
+   ===================================================== */
+#reportModal .modal-content{background:#fff;border:1px solid #d9dbea;color:#1b1d3a;backdrop-filter:none}
+#reportModal .modal-title{color:#1b1d3a}
+#reportModal .rep-sub{color:#5b5e84}
+#reportModal .count{color:#1b1d3a}
+#reportModal .text-muted{color:#5b5e84!important}
+#reportModal .table{--bs-table-color:#1b1d3a;--bs-table-hover-bg:#f0eeff;--bs-table-hover-color:#1b1d3a}
+#reportModal .table thead th{background:#ece9ff;color:#2b2470}
+#reportModal .table td{border-color:#e3e5f3}
+#reportModal .id-badge{background:#ece9ff;color:#4b2fd0;border-color:#c9bcff}
+#reportModal .room-chip{background:#e0f7fb;color:#0e7490;border-color:#a5e3ee}
+#reportModal .badge.text-bg-danger{background:#ffe3ea!important;color:#c0254f!important;border-color:#ffb3c6}
+#reportModal .badge.text-bg-success{background:#dcfaf0!important;color:#0f766e!important;border-color:#9be8d2}
+#reportModal .alert-danger{background:#ffe3ea;border-color:#ffb3c6;color:#a1173e}
+#reportModal .spinner-border{color:#5b3fe0!important}
+#reportModal .btn-outline-primary{--bs-btn-color:#5b3fe0;--bs-btn-border-color:#a898f5;--bs-btn-hover-color:#fff;--bs-btn-hover-bg:#5b3fe0;--bs-btn-hover-border-color:#5b3fe0}
