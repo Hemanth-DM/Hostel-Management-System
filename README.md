@@ -5,6 +5,7 @@ https://github.com/user-attachments/assets/db1ade6c-9269-4342-91fa-f74e6bb7264a
 
 Add the Student:
 https://github.com/user-attachments/assets/13aefbae-3a49-4493-b953-2f0d7fafb6f7
+
 https://github.com/user-attachments/assets/14eb539c-c828-44e6-9596-23154cde5b00
 
 View Student:
@@ -12,10 +13,13 @@ https://github.com/user-attachments/assets/16222df3-b171-4dcd-9395-d7b3917c1d1f
 
 Update Student Pending Fees:
 https://github.com/user-attachments/assets/fa8a68c4-b9bf-4c66-a067-0a254bec9633
+
 https://github.com/user-attachments/assets/77e3b7ec-796b-4d61-a918-38f83f50d096
 
 Deleting the Student Record:
+
 https://github.com/user-attachments/assets/a01e5819-a8c1-4f7f-9ed0-39cbe6fbfd3c
+
 https://github.com/user-attachments/assets/f2d1d07b-0ed3-4c59-9f30-5ab29144e076
 
 Reports:
