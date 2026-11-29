@@ -25,12 +25,18 @@ Reports:
 https://github.com/user-attachments/assets/76325317-a9b4-40d3-8da0-e97f24870ed8
 
 1.Students with Pending fees:
+https://github.com/user-attachments/assets/9aff23e9-7bb8-4b16-802e-5b6ca6a94c73
+
 https://github.com/user-attachments/assets/d8e993d0-3b95-4f6c-a28b-84130684a4b7
 
 2.Students in a Particular room:
+https://github.com/user-attachments/assets/328d300c-b99e-4c2c-b219-f53f87ee85f1
+
 https://github.com/user-attachments/assets/7d850b83-b214-4c01-ac9d-002d4311f0fd
 
 3.Students admitted in a period:
+https://github.com/user-attachments/assets/d76a7414-3cca-4973-95f6-fbd6cc905a83
+
 https://github.com/user-attachments/assets/6a787aa2-3b5d-467e-b659-cb487fd0d4c1
 
 
