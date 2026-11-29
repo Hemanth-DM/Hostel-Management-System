@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/7d850b83-b214-4c01-ac9d-002d4311f0fd
 3.Students admitted in a period:
 https://github.com/user-attachments/assets/d76a7414-3cca-4973-95f6-fbd6cc905a83
 
-https://github.com/user-attachments/assets/6a787aa2-3b5d-467e-b659-cb487fd0d4c1
+https://github.com/user-attachments/assets/6a787aa2-3b5d-467e-b659-cb487fd0d4c1.
 
 
 
