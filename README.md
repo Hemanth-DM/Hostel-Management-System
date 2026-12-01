@@ -39,6 +39,9 @@ https://github.com/user-attachments/assets/d76a7414-3cca-4973-95f6-fbd6cc905a83
 
 https://github.com/user-attachments/assets/6a787aa2-3b5d-467e-b659-cb487fd0d4c1.
 
+<img width="1902" height="855" alt="add student1" src="https://github.com/user-attachments/assets/82119ded-910f-40f4-a3f0-cff6439729e2" />
+
+
 
 
 
